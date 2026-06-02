@@ -1,0 +1,7 @@
+Python
+Streamlit
+Pandas
+NLTK
+PyPDF2
+Matplotlib
+Scikit-learn
